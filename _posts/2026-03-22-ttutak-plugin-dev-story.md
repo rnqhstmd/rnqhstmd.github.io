@@ -6,6 +6,8 @@ categories: [claude-code, plugin]
 tags: [claude-code, harness-engineering, plugin, automation]
 ---
 
+> 이 글은 ttutak v1.1.1 시점(2026년 3월)의 기록입니다. 지금 버전은 4.1.0이고 스킬 구성과 명령이 달라졌습니다. 최신 내용은 [ttutak 소개 페이지](https://rnqhstmd.github.io/ttutak/)에서 볼 수 있습니다.
+
 ## 왜 만들었나
 
 PRD 쓰고, 설계하고, 구현하고, 리뷰 받고, 커밋하고, PR 올리고. 매번 같은 사이클이었습니다. Claude Code를 쓰면서 각 단계를 자동화할 수 있겠다는 생각이 들었고, 그걸 하나의 플러그인으로 묶어보고 싶었습니다.
