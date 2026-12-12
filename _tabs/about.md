@@ -8,19 +8,28 @@ order: 4
 
 명지대학교 졸업 · Backend Developer
 
-Java와 Spring Boot 기반의 서버 개발을 주로 하고 있습니다. 클린 아키텍처와 DDD로 도메인 로직을 인프라에서 분리하는 설계를 선호하고, 외부 API 연동, 비동기 처리, 캐싱 전략 같은 실제 서비스에서 부딪히는 문제를 깔끔하게 풀어내는 걸 좋아합니다.
+Java와 Spring Boot로 서버를 만듭니다. 도메인 로직을 인프라에서 분리하는 설계를 선호하고, 외부 API 연동, 비동기 처리, 캐싱처럼 실제 서비스에서 부딪히는 문제를 주로 다룹니다.
 
-최근에는 Claude Code를 활용한 AI 기반 개발 워크플로우에 깊이 빠져 있습니다. LLM이 개발 프로세스의 각 단계를 어떻게 자동화할 수 있는지 탐구하고 있고, 그 결과물로 [ttutak](https://github.com/rnqhstmd/ttutak) 플러그인을 직접 만들었습니다. 이후 TDD를 개발 파이프라인에 강제로 적용한 [tddak](https://github.com/rnqhstmd/tddak)도 만들었습니다. 실패 테스트 없이 코드를 작성할 수 없고, 실행 증거 없이 완료를 선언할 수 없는 구조입니다.
+AI 에이전트에게 일을 맡길 때 어디서 멈추고 무엇을 확인해야 하는지에도 관심이 많습니다. 그 고민을 Claude Code와 Codex에서 쓰는 플러그인 두 개로 만들었습니다. 개발은 [ttutak](https://github.com/rnqhstmd/ttutak)이, 디자인은 [zhuzh](https://github.com/rnqhstmd/zhuzh)가 맡습니다.
 
 ---
 
-## 사이드 프로젝트
+## AI 플러그인
 
-| 프로젝트 | 설명 | 링크 |
+| 이름 | 설명 | 링크 |
 |---------|------|------|
-| **ttutak** | "개발해줘" 한마디면 PRD, 설계, 구현, 리뷰, 테스트, PR까지 처리하는 Claude Code 개발 자동화 플러그인 | [GitHub](https://github.com/rnqhstmd/ttutak) |
-| **tddak** | TDD를 강제하는 Claude Code 개발 파이프라인 — 실패 테스트 없이 코드 없고, 실행 증거 없이 완료 없다 | [GitHub](https://github.com/rnqhstmd/tddak) |
-| **mohashim** | 감자 캐릭터 '모하'가 집중력을 지켜봐 주는 Mac/Windows 생산성 앱 (Tauri v2) | [GitHub](https://github.com/rnqhstmd/mohashim) |
+| **ttutak · 뚝딱** | 프로젝트 지식 정리부터 테스트 먼저 개발, 실행 검증, PR까지 이어주는 개발 플러그인. 개발 작업은 검증을 통과해야 커밋합니다. | [GitHub](https://github.com/rnqhstmd/ttutak) · [소개](https://rnqhstmd.github.io/ttutak/) |
+| **zhuzh** | 브랜드, 그래픽, 화면, 영상을 기획하고 만들고 점검하는 디자인 플러그인. 바꾸기 전과 후를 나란히 보고 고를 수 있습니다. | [GitHub](https://github.com/rnqhstmd/zhuzh) · [소개](https://rnqhstmd.github.io/zhuzh/) |
+
+## 프로젝트
+
+| 이름 | 설명 | 링크 |
+|---------|------|------|
+| **wherewego** | 카카오톡 챗봇에 릴스를 공유하면 AI가 장소를 찾아 3D 지구본에 꽂아주는 데이트 지도 | [GitHub](https://github.com/rnqhstmd/wherewego) |
+| **mohashim** | 감자 캐릭터 '모하'가 집중력을 지켜봐 주는 Mac/Windows 앱 | [GitHub](https://github.com/rnqhstmd/mohashim) |
+| **odiya2** | 약속 시간을 역산해 출발 알림을 보내고 친구를 재촉해 주는 약속 관리 서비스 | [GitHub](https://github.com/rnqhstmd/odiya2) |
+| **realtime-chat** | 이벤트 소싱과 CQRS로 만드는 실시간 대화 서버 | [GitHub](https://github.com/rnqhstmd/realtime-chat) |
+| **ecommerce** | 클린 아키텍처와 DDD를 적용한 이커머스 플랫폼 | [GitHub](https://github.com/rnqhstmd/ecommerce) |
 
 ---
 
