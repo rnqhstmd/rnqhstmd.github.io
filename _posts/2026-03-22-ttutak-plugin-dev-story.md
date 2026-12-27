@@ -6,7 +6,7 @@ categories: [claude-code, plugin]
 tags: [claude-code, harness-engineering, plugin, automation]
 ---
 
-> 이 글은 ttutak v1.1.1 시점(2026년 3월)의 기록입니다. 지금 버전은 4.1.0이고 스킬 구성과 명령이 달라졌습니다. 최신 내용은 [ttutak 소개 페이지](https://rnqhstmd.github.io/ttutak/)에서 볼 수 있습니다.
+> 이 글은 ttutak v1.1.1 시점(2026년 3월)의 기록입니다. 지금은 저장소 이름이 ttuk-ttak으로 바뀌었고 스킬 구성과 명령이 달라졌습니다. 최신 내용은 [소개 페이지](https://rnqhstmd.github.io/ttuk-ttak/)에서 볼 수 있습니다.
 
 ## 왜 만들었나
 
