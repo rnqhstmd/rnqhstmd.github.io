@@ -18,8 +18,8 @@ AI 에이전트에게 일을 맡길 때 어디서 멈추고 무엇을 확인해�
 
 | 이름 | 설명 | 링크 |
 |---------|------|------|
-| **ttuk-ttak · 뚝딱** | 프로젝트 지식 정리부터 테스트 먼저 개발, 실행 검증, PR까지 이어주는 개발 플러그인. 개발 작업은 검증을 통과해야 커밋합니다. | [GitHub](https://github.com/rnqhstmd/ttuk-ttak) · [소개](https://rnqhstmd.github.io/ttuk-ttak/) |
-| **zhuzh** | 브랜드, 그래픽, 화면, 영상을 기획하고 만들고 점검하는 디자인 플러그인. 바꾸기 전과 후를 나란히 보고 고를 수 있습니다. | [GitHub](https://github.com/rnqhstmd/zhuzh) · [소개](https://rnqhstmd.github.io/zhuzh/) |
+| **ttuk-ttak · 뚝딱** | 팀의 지식, 할 일, 결정을 저장소에 두고 누구의 AI든 먼저 읽고 시작하게 하는 개발 플러그인. 지난 결정과 다른 요청이면 먼저 묻고, 개발은 테스트부터 씁니다. | [GitHub](https://github.com/rnqhstmd/ttuk-ttak) · [소개](https://rnqhstmd.github.io/ttuk-ttak/) |
+| **zhuzh** | AI가 만든 화면에서 어색한 곳을 짚어 고치는 디자인 플러그인. 바꾸기 전과 후를 나란히 보고 고를 수 있습니다. | [GitHub](https://github.com/rnqhstmd/zhuzh) · [소개](https://rnqhstmd.github.io/zhuzh/) |
 
 ## 프로젝트
 
