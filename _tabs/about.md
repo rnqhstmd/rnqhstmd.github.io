@@ -10,7 +10,7 @@ order: 4
 
 Java와 Spring Boot로 서버를 만듭니다. 도메인 로직을 인프라에서 분리하는 설계를 선호하고, 외부 API 연동, 비동기 처리, 캐싱처럼 실제 서비스에서 부딪히는 문제를 주로 다룹니다.
 
-AI 에이전트에게 일을 맡길 때 어디서 멈추고 무엇을 확인해야 하는지에도 관심이 많습니다. 그 고민을 Claude Code와 Codex에서 쓰는 플러그인 두 개로 만들었습니다. 개발은 [ttutak](https://github.com/rnqhstmd/ttutak)이, 디자인은 [zhuzh](https://github.com/rnqhstmd/zhuzh)가 맡습니다.
+AI 에이전트에게 일을 맡길 때 어디서 멈추고 무엇을 확인해야 하는지에도 관심이 많습니다. 그 고민을 Claude Code와 Codex에서 쓰는 플러그인 두 개로 만들었습니다. 개발은 [ttuk-ttak](https://github.com/rnqhstmd/ttuk-ttak)이, 디자인은 [zhuzh](https://github.com/rnqhstmd/zhuzh)가 맡습니다.
 
 ---
 
@@ -18,7 +18,7 @@ AI 에이전트에게 일을 맡길 때 어디서 멈추고 무엇을 확인해�
 
 | 이름 | 설명 | 링크 |
 |---------|------|------|
-| **ttutak · 뚝딱** | 프로젝트 지식 정리부터 테스트 먼저 개발, 실행 검증, PR까지 이어주는 개발 플러그인. 개발 작업은 검증을 통과해야 커밋합니다. | [GitHub](https://github.com/rnqhstmd/ttutak) · [소개](https://rnqhstmd.github.io/ttutak/) |
+| **ttuk-ttak · 뚝딱** | 프로젝트 지식 정리부터 테스트 먼저 개발, 실행 검증, PR까지 이어주는 개발 플러그인. 개발 작업은 검증을 통과해야 커밋합니다. | [GitHub](https://github.com/rnqhstmd/ttuk-ttak) · [소개](https://rnqhstmd.github.io/ttuk-ttak/) |
 | **zhuzh** | 브랜드, 그래픽, 화면, 영상을 기획하고 만들고 점검하는 디자인 플러그인. 바꾸기 전과 후를 나란히 보고 고를 수 있습니다. | [GitHub](https://github.com/rnqhstmd/zhuzh) · [소개](https://rnqhstmd.github.io/zhuzh/) |
 
 ## 프로젝트
