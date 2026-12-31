@@ -14,7 +14,7 @@ Java와 Spring Boot로 서버를 만드는 백엔드 개발자입니다. 회사�
 
 요청이 한꺼번에 몰리거나 외부 시스템이 멈췄을 때도 버티는 서버에 관심이 많습니다. 선착순 쿠폰의 중복 발급을 막고, 로그인 재시도가 커넥션 풀을 바닥내지 않게 고치고, DB와 Redis 연결을 일부러 끊어 이벤트가 유실되지 않는지 확인했습니다. 도메인 로직은 인프라와 분리해 따로 테스트할 수 있게 만듭니다.
 
-AI를 개발에 활용하는 방법도 꾸준히 찾고 있습니다. 2026년에는 Claude Code와 Codex에서 쓰는 플러그인 두 개를 만들어 공개했습니다. [ttuk-ttak](https://github.com/rnqhstmd/ttuk-ttak)은 AI가 팀의 지난 결정을 먼저 읽고 테스트부터 쓰게 하고, [zhuzh](https://github.com/rnqhstmd/zhuzh)는 AI가 만든 화면을 다듬습니다. 만들고 써 보며 배운 것은 [ai-dev-notes](https://github.com/rnqhstmd/ai-dev-notes)에 정리합니다.
+AI를 개발에 활용하는 방법도 꾸준히 찾고 있습니다. 2026년에는 Claude Code와 Codex에서 쓰는 플러그인 두 개를 만들어 공개했습니다. [ttuk-ttak](https://github.com/rnqhstmd/ttuk-ttak)은 AI가 팀의 지난 결정을 먼저 읽고 테스트부터 쓰게 하고, [dadeum](https://github.com/rnqhstmd/dadeum)은 AI가 만든 화면을 다듬습니다. 만들고 써 보며 배운 것은 [ai-dev-notes](https://github.com/rnqhstmd/ai-dev-notes)에 정리합니다.
 
 ---
 
@@ -23,7 +23,7 @@ AI를 개발에 활용하는 방법도 꾸준히 찾고 있습니다. 2026년에
 | 이름 | 설명 | 링크 |
 |---------|------|------|
 | **ttuk-ttak** | 팀의 지식, 할 일, 결정을 저장소에 두고 누구의 AI든 먼저 읽고 시작하게 하는 개발 플러그인. 지난 결정과 다른 요청이면 먼저 묻고, 개발은 테스트부터 씁니다. | [GitHub](https://github.com/rnqhstmd/ttuk-ttak) · [소개](https://rnqhstmd.github.io/ttuk-ttak/) |
-| **zhuzh** | AI가 만든 화면에서 어색한 곳을 짚어 고치는 디자인 플러그인. 바꾸기 전과 후를 나란히 보고 고를 수 있습니다. | [GitHub](https://github.com/rnqhstmd/zhuzh) · [소개](https://rnqhstmd.github.io/zhuzh/) |
+| **dadeum** | AI가 만든 화면에서 어색한 곳을 짚어 고치는 디자인 플러그인. 바꾸기 전과 후를 나란히 보고 고를 수 있습니다. | [GitHub](https://github.com/rnqhstmd/dadeum) · [소개](https://rnqhstmd.github.io/dadeum/) |
 
 ## 프로젝트
 
